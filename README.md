@@ -3,9 +3,10 @@
 你好，这里是 **ybblab** —— 一起造点好玩的～
 
 开源项目：
-
-- **[Droidance](https://github.com/ybblab/Droidance)** — 纯视觉安卓端侧 AI 智能体，后台虚拟屏运行，无需 Root 和电脑
+- **[DD远程 DD-Remote](https://github.com/ybblab/DD-Remote)** - 随时随地，远程使用 Android，应用运行在独立虚拟屏里，手机保持锁屏，画面和声音加密直达。
 - **[揪咪 Jiumi](https://github.com/ybblab/Jiumi)** — 开源安卓应用行为与隐私监测工具，看清 App 在前台和后台做了什么
+- **[Droidance](https://github.com/ybblab/Droidance)** — 纯视觉安卓端侧 AI 智能体，后台虚拟屏运行，无需 Root 和电脑
+
 
 很高兴你逛到这里！欢迎下载试用、点个 ⭐ 支持，也随时欢迎提 Issue / PR 交流想法。
 
